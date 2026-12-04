@@ -6,11 +6,11 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
 .hero {
-  padding-block: 48px 32px;
+  padding-block: 40px 32px;
+  text-align: center;
 }
 
 .paper-header h1 {
-  text-align: center;
   line-height: 1.18;
   font-weight: 600;
 }
@@ -25,27 +25,31 @@
 
 .paper-title {
   display: block;
-  max-width: 43ch;
+  max-width: 48ch;
   margin-inline: auto;
-  font-size: clamp(26px, 3.2vw, 44px);
+  font-size: clamp(26px, 3.2vw, 42px);
   font-weight: 500;
   letter-spacing: -.035em;
   text-wrap: balance;
 }
 
+.title-term {
+  white-space: nowrap;
+}
+
 .authors {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 20px;
-  max-width: 940px;
-  margin: 24px 0 0;
+  max-width: 1040px;
+  margin: 20px auto 0;
   padding: 0;
   list-style: none;
   font-size: 15px;
-  line-height: 1.7;
+  line-height: 1.9;
+  text-wrap: balance;
 }
 
 .authors li {
+  display: inline-block;
+  margin-inline: 8px;
   white-space: nowrap;
 }
 
@@ -55,21 +59,16 @@
 }
 
 .paper-meta {
-  display: flex;
-  align-items: start;
-  flex-wrap: wrap;
-  column-gap: 16px;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
   margin-top: 12px;
   font-size: 13px;
   line-height: 1.5;
 }
 
 .author-details {
-  min-width: 0;
-}
-
-.author-details[open] {
-  flex-basis: 100%;
+  max-width: 100%;
 }
 
 .author-details summary,
@@ -88,6 +87,7 @@
   gap: 12px;
   width: fit-content;
   min-height: 40px;
+  margin-inline: auto;
   padding: 8px 12px;
   cursor: pointer;
   border: 1px solid var(--line);
@@ -127,6 +127,7 @@
   border-radius: 8px;
   background: var(--wash);
   color: var(--muted);
+  text-align: start;
 }
 
 .affiliations {
@@ -154,7 +155,6 @@
 }
 
 .release-status {
-  padding-block: 10px;
   color: var(--muted);
 }
 
@@ -162,7 +162,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
-  margin-top: 32px;
+  margin-top: 24px;
 }
 
 .asset-gallery figure {
@@ -187,10 +187,9 @@
 
 .abstract-section {
   display: grid;
-  grid-template-columns: minmax(145px, 1fr) minmax(0, 3fr);
-  align-items: start;
-  gap: 32px;
-  padding-block: 32px 40px;
+  justify-items: center;
+  gap: 16px;
+  padding-block: 28px 40px;
   border-block: 1px solid var(--line);
 }
 
@@ -211,13 +210,12 @@
   }
 
   .authors {
-    gap: 4px 12px;
     margin-top: 16px;
     font-size: 14px;
   }
 
-  .paper-meta {
-    column-gap: 12px;
+  .authors li {
+    margin-inline: 5px;
   }
 
   .asset-gallery {
@@ -231,7 +229,6 @@
   }
 
   .abstract-section {
-    grid-template-columns: 1fr;
     gap: 12px;
     padding-block: 24px 28px;
   }
