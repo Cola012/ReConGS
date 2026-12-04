@@ -15,7 +15,7 @@
 <meta content="summary_large_image" name="twitter:card"/>
 <link href="https://cola012.github.io/ReConGS/" rel="canonical"/>
 <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="style.css?v=2" rel="stylesheet"/>
+<link href="style.css?v=3" rel="stylesheet"/>
 <script defer="" src="script.js"></script>
 </head>
 <body>
@@ -23,8 +23,6 @@
 <svg aria-hidden="true" class="icon-definitions" xmlns="http://www.w3.org/2000/svg">
 <symbol id="icon-arrow" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></symbol>
 <symbol id="icon-expand" viewbox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"></path></symbol>
-<symbol id="icon-paper" viewbox="0 0 24 24"><path d="M14 3H5v18h14V8zm0 0v5h5M8 12h8m-8 4h8"></path></symbol>
-<symbol id="icon-code" viewbox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 20"></path></symbol>
 <symbol id="icon-copy" viewbox="0 0 24 24"><rect height="13" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V3H3v13h5"></path></symbol>
 <symbol id="icon-github" viewbox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.8c3.3-.4 6.7-1.6 6.7-7.2a5.6 5.6 0 0 0-1.5-3.9 5.2 5.2 0 0 0-.1-3.9s-1.2-.4-4 1.5a13.8 13.8 0 0 0-7.2 0C5.1-.2 3.9.2 3.9.2a5.2 5.2 0 0 0-.1 3.9A5.6 5.6 0 0 0 2.3 8c0 5.6 3.4 6.8 6.7 7.2A3.5 3.5 0 0 0 8 18v4" transform="translate(1 1) scale(.92)"></path></symbol>
 </svg>
@@ -35,7 +33,8 @@
 <span>ReConGS</span>
 </a>
 <nav aria-label="Main navigation">
-<a href="#overview">Overview</a>
+<a href="#abstract">Abstract</a>
+<a href="#overview">Method</a>
 <a href="#results">Results</a>
 <a href="#comparison">Comparisons</a>
 <a href="#citation">Citation</a>
@@ -45,33 +44,40 @@
 </header>
 <main id="main">
 <section aria-labelledby="project-name" class="hero container" id="top">
-<p class="eyebrow">Text-to-3D generation</p>
-<h1 id="project-name">ReCon<span>GS</span></h1>
-<p class="paper-title">Decoder-Aware Feature Coupling and Reliability-Aware<br class="desktop-break"/> Gaussian Refinement for Text-to-3D Generation</p>
-<p class="authors">
-<span>Jiaheng Xu<sup>1</sup></span>
-<span>Yurong Zeng<sup>1</sup></span>
-<span>Vladimir Golovko<sup>2,3</sup></span>
-<span>Abdulkadir Sengur<sup>4</sup></span>
-<span>Aura Conci<sup>5</sup></span>
-<span>Karen Egiazarian<sup>6</sup></span>
-<span>Yan Tian<sup>1,7,*</sup></span>
-<span>Xun Wang<sup>1</sup></span>
-</p>
-<div class="affiliations">
-<p><sup>1</sup> School of Computer Science and Technology, Zhejiang Gongshang University, Hangzhou 310018, China</p>
-<p><sup>2</sup> John Paul II University in Biała Podlaska, Biała Podlaska 21-500, Poland</p>
-<p><sup>3</sup> Laboratory of Artificial Neural Networks, Brest State Technical University, Brest 224017, Republic of Belarus</p>
-<p><sup>4</sup> Department of Electrical and Electronic Engineering, Faculty of Technology, Firat University, Elazig 23000, Turkey</p>
-<p><sup>5</sup> Department of Computer Science, Universidade Federal Fluminense, Niteroi 24210-346, Brazil</p>
-<p><sup>6</sup> Department of Computing Sciences, Tampere University, Tampere 33720, Finland</p>
-<p><sup>7</sup> Zhejiang Key Laboratory of Big Data and Future E-Commerce Technology, Hangzhou 310018, China</p>
-</div>
-<p class="correspondence">* Corresponding author: <a href="mailto:tianyan@zjgsu.edu.cn">Yan Tian</a></p>
-<div aria-label="Project resources" class="resources">
-<button class="resource unavailable" disabled="" type="button"><svg aria-hidden="true" class="icon"><use href="#icon-paper"></use></svg>Paper <span class="soon">Coming soon</span></button>
-<button class="resource unavailable" disabled="" type="button"><svg aria-hidden="true" class="icon"><use href="#icon-code"></use></svg>Code <span class="soon">Coming soon</span></button>
-<a class="resource primary" href="https://github.com/Cola012/ReConGS"><svg aria-hidden="true" class="icon"><use href="#icon-github"></use></svg>GitHub <svg aria-hidden="true" class="icon arrow"><use href="#icon-arrow"></use></svg></a>
+<div class="paper-header">
+  <h1 id="project-name"><span class="project-name">ReConGS</span><span class="paper-title">Decoder-Aware Feature Coupling and Reliability-Aware Gaussian Refinement for Text-to-3D Generation</span></h1>
+  <ul class="authors" role="list" aria-label="Authors">
+    <li>Jiaheng Xu<sup>1</sup></li>
+    <li>Zhaocheng Xu<sup>1</sup></li>
+    <li>Yurong Zeng<sup>1</sup></li>
+    <li>Jian Jiang<sup>2</sup></li>
+    <li>Vladimir Golovko<sup>3,4</sup></li>
+    <li>Abdulkadir Sengur<sup>5</sup></li>
+    <li>Aura Conci<sup>6</sup></li>
+    <li>Karen Egiazarian<sup>7</sup></li>
+    <li>Xun Wang<sup>1,*</sup></li>
+    <li>Yan Tian<sup>1,8,*</sup></li>
+  </ul>
+  <div class="paper-meta">
+    <details class="author-details">
+      <summary>Author affiliations</summary>
+      <div class="affiliation-panel">
+        <ol class="affiliations">
+          <li>School of Computer Science and Technology, Zhejiang Gongshang University, Hangzhou 310018, China</li>
+          <li>Center of Big Data, China Digital Culture Group Co., Ltd, 100176, Beijing, China</li>
+          <li>John Paul II University in Biała Podlaska, Biała Podlaska 21-500, Poland</li>
+          <li>Laboratory of Artificial Neural Networks, Brest State Technical University, Brest 224017, Republic of Belarus</li>
+          <li>Department of Electrical and Electronic Engineering, Faculty of Technology, Firat University, Elazig 23000, Turkey</li>
+          <li>Department of Computer Science, Universidade Federal Fluminense, Niteroi 24210-346, Brazil</li>
+          <li>Department of Computing Sciences, Tampere University, Tampere 33720, Finland</li>
+          <li>Zhejiang Key Laboratory of Big Data and Future E-Commerce Technology, Hangzhou 310018, China</li>
+        </ol>
+        <p>Karen Egiazarian is a Fellow of the IEEE.</p>
+        <p>* Corresponding authors: <a href="mailto:wx@zjgsu.edu.cn">Xun Wang</a> and <a href="mailto:tianyan@zjgsu.edu.cn">Yan Tian</a></p>
+      </div>
+    </details>
+    <p class="release-status">Paper and code coming soon</p>
+  </div>
 </div>
 <div aria-label="Generated ReConGS assets" class="asset-gallery">
 <figure>
@@ -86,7 +92,7 @@
 <img alt="Two rendered views of a red knitted hat with a pompom generated by ReConGS" height="520" src="assets/hat.webp" width="780"/>
 <span class="expand-hint"><svg aria-hidden="true" class="icon"><use href="#icon-expand"></use></svg></span>
 </button>
-<figcaption>“A red knitted hat<br/>with a pompom”</figcaption>
+<figcaption>“A red knitted hat with a pompom”</figcaption>
 </figure>
 <figure>
 <button aria-label="Enlarge rubber duck renders" class="asset-preview zoomable" data-caption="A yellow rubber duck — two rendered views of one ReConGS asset." data-zoom="assets/duck.webp" type="button">
@@ -100,18 +106,18 @@
 <img alt="Two rendered views of a red fox with a white-tipped tail generated by ReConGS" height="520" src="assets/fox.webp" width="780"/>
 <span class="expand-hint"><svg aria-hidden="true" class="icon"><use href="#icon-expand"></use></svg></span>
 </button>
-<figcaption>“A red fox with<br/>a white-tipped tail”</figcaption>
+<figcaption>“A red fox with a white-tipped tail”</figcaption>
 </figure>
 </div>
-<p class="gallery-caption">One text prompt, one explicit 3D Gaussian asset.<span> Two rendered views per example.</span></p>
+<p class="gallery-caption">Each prompt produces one 3D Gaussian asset, shown from two viewpoints.</p>
 </section>
-<section aria-labelledby="abstract-title" class="abstract-section">
-<div class="reading-width">
-<p class="section-kicker">The idea</p>
-<h2 id="abstract-title">Structural knowledge.<br/>Dependable visual evidence.</h2>
-<p>Text-to-3D generation with pretrained video and reconstruction models requires structurally compatible features and dependable visual evidence. Feature-value alignment alone leaves cross-view relationships insufficiently constrained, while inconsistent generated details can induce unsupported geometric corrections.</p>
-<p>ReConGS addresses both issues. <strong>Cross-view feature coupling</strong> combines F3D interaction, feature–relation distillation, and adaptive low-rank adaptation of a pretrained reconstruction tail. <strong>Reliability-aware refinement</strong> retains view-specific evidence and uses agreement, support, and directional coverage to control appearance and geometry corrections, with stricter control for geometry. The result is an explicit 3D Gaussian asset without test-time gradient optimization.</p>
-</div>
+<section aria-labelledby="abstract-title" class="abstract-section container" id="abstract">
+  <h2 id="abstract-title">Abstract</h2>
+  <div class="abstract-copy">
+    <p>Combining pretrained video generation with 3D reconstruction enables efficient synthesis of reusable 3D assets from text for content creation and simulation. However, two limitations remain: (1) generative features may not preserve the cross-view relationships required by a pretrained reconstruction decoder, and (2) inconsistent generated details can introduce geometric artifacts during refinement.</p>
+    <p>We propose Reconstruction-Consistent Gaussian Splatting (ReConGS), a text-to-3D framework combining Feature Coupling for 3D Reconstruction (F3D) and reliability-aware Gaussian refinement. F3D transfers structural knowledge through view interaction and joint feature-relation distillation, while adaptive low-rank adaptation (AdaLoRA) establishes compatibility with the pretrained decoder. Cross-view agreement and coverage determine how strongly generated observations guide appearance and geometry corrections, imposing stricter constraints on geometry to limit shape distortions from inconsistent details.</p>
+    <p>ReConGS produces explicit 3D Gaussian splatting (3DGS) assets without test-time gradient optimization. Experiments on T3Bench and Objaverse++ demonstrate substantial visual-quality improvements over existing methods, increasing T3Bench Quality from 38.59 to 61.82 over the reference baseline.</p>
+  </div>
 </section>
 <section aria-labelledby="overview-title" class="section container" id="overview">
 <div class="section-heading">
@@ -128,7 +134,7 @@
 <div class="pipeline-result"><span aria-hidden="true" class="result-dot"></span>Explicit 3D Gaussian asset<span class="result-note">No per-asset gradient optimization</span></div>
 </div>
 <details class="method-details">
-<summary><span>Inside the two components</span><span class="details-hint">Explore the method <span aria-hidden="true">+</span></span></summary>
+<summary><span>Feature coupling and Gaussian refinement</span></summary>
 <div class="module-grid">
 <figure><button aria-label="Enlarge cross-view feature coupling diagram" class="figure-button zoomable" data-caption="Cross-view feature coupling and reconstruction-tail adaptation. Feature and relation supervision are used during adaptation." data-zoom="assets/module1.webp" type="button"><img alt="F3D cross-view features connect through stitching to AnySplat; a frozen teacher supervises features and relations, and AdaLoRA distributes rank capacity" height="1183" loading="lazy" src="assets/module1.webp" width="1800"/></button><figcaption><h3>Cross-view feature coupling</h3><p>Feature and relation distillation establish compatibility with the reconstruction tail. Adaptive LoRA allocates capacity across layers; the tail is fixed during subsequent generation training.</p></figcaption></figure>
 <figure><button aria-label="Enlarge reliability-aware refinement diagram" class="figure-button zoomable" data-caption="Reliability-aware Gaussian refinement. Geometry gates are no larger than appearance gates, and evidence is recomputed after each forward update." data-zoom="assets/module2.webp" type="button"><img alt="Per-view RGB and VGG rendering discrepancies provide agreement, support, and coverage cues for gated appearance and geometry updates" height="1463" loading="lazy" src="assets/module2.webp" width="1800"/></button><figcaption><h3>Reliability-aware refinement</h3><p>Retain view-specific evidence before aggregation. Separate gates control appearance and geometry, with stricter evidence requirements for geometry and bounded updates to position, scale, and color.</p></figcaption></figure>
@@ -156,7 +162,7 @@
 <tr><th scope="row">TIGON</th><td>59.16 <span>± 0.31</span></td><td>29.12 <span>± 0.24</span></td><td>44.14 <span>± 0.23</span></td><td>31.24 <span>± 0.03</span></td><td>73.37 <span>± 0.96</span></td></tr>
 <tr><th scope="row">DiffSplat</th><td>59.45 <span>± 0.24</span></td><td>37.21 <span>± 0.19</span></td><td>48.33 <span>± 0.16</span></td><td><strong>32.21</strong> <span>± 0.03</span></td><td>67.48 <span>± 0.76</span></td></tr>
 <tr><th scope="row">VIST3A</th><td>38.59 <span>± 0.18</span></td><td>29.40 <span>± 0.29</span></td><td>34.00 <span>± 0.21</span></td><td>22.95 <span>± 0.08</span></td><td>51.34 <span>± 0.94</span></td></tr>
-<tr class="ours"><th scope="row">ReConGS <span class="ours-label">Ours</span></th><td><strong>61.82</strong> <span>± 0.23</span></td><td><strong>38.45</strong> <span>± 0.21</span></td><td><strong>50.14</strong> <span>± 0.17</span></td><td>31.63 <span>± 0.04</span></td><td><strong>76.34</strong> <span>± 0.68</span></td></tr>
+<tr class="ours"><th scope="row">ReConGS</th><td><strong>61.82</strong> <span>± 0.23</span></td><td><strong>38.45</strong> <span>± 0.21</span></td><td><strong>50.14</strong> <span>± 0.17</span></td><td>31.63 <span>± 0.04</span></td><td><strong>76.34</strong> <span>± 0.68</span></td></tr>
 </tbody>
 </table>
 </div>
@@ -189,15 +195,15 @@
 </div>
 </section>
 <section aria-labelledby="citation-title" class="section citation-section container" id="citation">
-<div class="section-heading"><div><p class="section-kicker">Reference</p><h2 id="citation-title">Project citation</h2></div><p class="section-intro">BibTeX for this project page.<br/>Paper and implementation links will be added when available.</p></div>
+<div class="section-heading"><div><p class="section-kicker">Reference</p><h2 id="citation-title">Project citation</h2></div><p class="section-intro">BibTeX for this project page.</p></div>
 <div class="citation-block">
 <button id="copy-citation" type="button"><svg aria-hidden="true" class="icon"><use href="#icon-copy"></use></svg><span>Copy BibTeX</span></button>
 <pre><code id="bibtex">@misc{xu2026recongs,
   title  = {ReConGS: Decoder-Aware Feature Coupling and Reliability-Aware
             Gaussian Refinement for Text-to-3D Generation},
-  author = {Xu, Jiaheng and Zeng, Yurong and Golovko, Vladimir and
-            Sengur, Abdulkadir and Conci, Aura and Egiazarian, Karen and
-            Tian, Yan and Wang, Xun},
+  author = {Xu, Jiaheng and Xu, Zhaocheng and Zeng, Yurong and Jiang, Jian and
+            Golovko, Vladimir and Sengur, Abdulkadir and Conci, Aura and
+            Egiazarian, Karen and Wang, Xun and Tian, Yan},
   year   = {2026},
   url    = {https://github.com/Cola012/ReConGS}
 }</code></pre>
@@ -206,7 +212,7 @@
 </section>
 <section class="funding-section container" aria-labelledby="funding-title">
 <h2 id="funding-title">Acknowledgments</h2>
-<p>This work was supported by the National Key R&amp;D Program of China (No. 2024YFB3309503), the Key Program of the Joint Funds of the National Natural Science Foundation of China (No. U25A20440), and the Zhejiang Province Natural Science Foundation (No. LZ24F020001).</p>
+<p>This work was supported by the National Key R&amp;D Program of China (No. 2024YFB3309503), the Key Program of the Joint Funds of the National Natural Science Foundation of China (No. U25A20440), the Provincial Key Laboratory of Big Data and Future E-Commerce Technologies (No. 2024E10050), and the Zhejiang Province Natural Science Foundation (No. LZ24F020001).</p>
 </section>
 </main>
 <footer class="site-footer"><div class="container footer-inner"><span>ReConGS <span class="footer-divider">/</span> Text-to-3D generation</span><a href="https://github.com/Cola012/ReConGS">Project repository <svg aria-hidden="true" class="icon"><use href="#icon-arrow"></use></svg></a></div></footer>
